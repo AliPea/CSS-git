@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Chen - Digital Designer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="master.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Alex Chen</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Digital Designer</h1>
+                <p>Creating beautiful, functional experiences that make a difference</p>
+                <a href="#about" class="cta-button">Discover My Work</a>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I'm a passionate digital designer with over 5 years of experience creating compelling visual experiences. My approach combines strategic thinking with creative execution to deliver designs that not only look beautiful but also solve real problems.</p>
+                        <p>When I'm not designing, you'll find me exploring the latest design trends, experimenting with new tools, or hiking in the great outdoors for inspiration.</p>
+                    </div>
+                    <div class="about-image">
+                        <div class="profile-card">
+                            <i class="fas fa-user-circle" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                            <h3>Alex Chen</h3>
+                            <p>Digital Designer & Creative Problem Solver</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fas fa-paint-brush skill-icon"></i>
+                        <h3>UI/UX Design</h3>
+                        <p>Creating intuitive and beautiful user interfaces with a focus on user experience and accessibility.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3>Frontend Development</h3>
+                        <p>Bringing designs to life with clean, semantic HTML5, CSS3, and modern JavaScript frameworks.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-mobile-alt skill-icon"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Ensuring perfect experiences across all devices and screen sizes with mobile-first approach.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-lightbulb skill-icon"></i>
+                        <h3>Creative Strategy</h3>
+                        <p>Developing design solutions that align with business goals and user needs through strategic thinking.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+            </div>
+            <p>&copy; 2025 Alex Chen. Designed with passion and precision.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll behavior and header background change on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+
+        // Add click animations to skill cards
+        document.querySelectorAll('.skill-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'translateY(-10px)';
+                }, 150);
+            });
+        });
+    </script>
+</body>
+</html>
